@@ -147,6 +147,10 @@ Restart HA after saving. No JS editing required and this survives future HACS up
 
 This integration is free and will always be free. If you find it useful, skip the coffee and give $5 to someone who deserves it.
 
+## Contributors
+
+Thanks to [chrisch4n](https://github.com/chrisch4n) for the 1.2.1 contribution: a sidebar menu button for narrow screens and the companion app, live stat updates, a working Restart Supervisor button, access token refresh, and several smaller fixes.
+
 ## License
 
 MIT
